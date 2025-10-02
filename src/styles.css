@@ -1,1 +1,62 @@
 /* You can add global styles to this file, and also import other style files */
+/* Enhanced poll cards */
+.poll-card {
+  transition: all 0.3s ease;
+  border: 1px solid #e9ecef;
+}
+
+.poll-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-color: #007bff;
+}
+
+/* Voting options */
+.vote-option {
+  transition: all 0.2s ease;
+}
+
+.vote-option:hover:not(.active):not(:disabled) {
+  background-color: #f8f9fa;
+  border-color: #007bff;
+}
+
+.vote-option.active {
+  background-color: #007bff;
+  border-color: #007bff;
+  color: white;
+}
+
+/* Progress bars for results */
+.progress {
+  background-color: #e9ecef;
+  border-radius: 4px;
+}
+
+.progress-bar {
+  transition: width 0.5s ease-in-out;
+}
+
+/* Navigation tabs */
+.nav-tabs .nav-link.active {
+  font-weight: 600;
+  border-bottom: 3px solid #007bff;
+}
+
+/* Loading animations */
+.spinner-border {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+  .card-body {
+    padding: 1rem;
+  }
+  
+  .btn-lg {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+  }
+}
